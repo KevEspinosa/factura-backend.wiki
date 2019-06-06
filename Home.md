@@ -3,7 +3,7 @@
 ## Backend - Frontend. 
 Integrantes: Jonathan Morillo, Kevin Espinosa
 
-###Descripción del proyecto
+### Descripción del proyecto
 
 El momento que una factura (arreglo de productos, datos del cliente, fecha) es generada
 se tiene que almacenar en la base de datos la información de que cliente compro, que
@@ -13,7 +13,7 @@ que la cantidad del producto vendido no supera la cantidad de stock en la base d
 esto sucede devolverá un mensaje 400. Si el cliente de la factura no esta almacenado en la
 base de datos se guardara.
 
-###Tecnologías:
+### Tecnologías:
 
 * Swagger
 * Symfony
