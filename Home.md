@@ -1,7 +1,7 @@
 # Proyecto Facturación. Tecnología PHP
 
 ## Backend - Frontend. 
-Integrantes: Jonathan Morillo, Kevin Espinosa
+Desarollado por: Jonathan Morillo, Kevin Espinosa
 
 ### Descripción del proyecto
 
