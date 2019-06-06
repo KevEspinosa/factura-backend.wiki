@@ -17,7 +17,6 @@ base de datos se guardara.
 
 * Swagger
 * Symfony
-* NodeJs
 * Postgress
-* Insomnia RestApi Client
+* Git
 * Ide: PhpStorm.
